@@ -1,0 +1,6 @@
+_cio_customer_id,_cio_name,_cio_timestamp,csm,renewal_date
+elena.ellis@example.org,login,1672531200,,
+candice.clarin@example.org,login,1675209600,,
+alfred.adams@example.org,login,1677724800,,
+bert.blee@example.org,purchase ,1674384000,Thomas,1695072000
+david.daniels@example.org,purchase ,1676486400,Marlene,1676486400

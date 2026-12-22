@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a2d">
+<title>NovaPay — Smarter Payments</title>
+<style>
+:root{--navy:#071a2d;--navy2:#0d2942;--green:#5ee38b;--green2:#23c76b;--ink:#102235;--muted:#718096;--line:#e7edf2;--paper:#f4f8f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff18}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:22px;letter-spacing:-.7px}.brand em{font-style:normal;color:var(--green)}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#75f0a0,#19b967);display:grid;place-items:center;color:#082238;font-weight:950;font-size:21px;box-shadow:0 6px 22px #23c76b44}.tag{font-size:9px;letter-spacing:1.4px;color:#b7c7d3;margin-top:2px}.links{display:flex;gap:27px;color:#d5e0e8;font-size:13px}.links a:hover{color:var(--green)}.nav-actions{display:flex;gap:10px}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn-green{background:var(--green);color:#062238}.btn-outline{border:1px solid #ffffff55;color:white;background:transparent}.btn-dark{background:var(--navy);color:white}.menu{display:none;background:transparent;color:white;border:0;font-size:25px}
+.hero{background:radial-gradient(circle at 80% 35%,#174c58 0,#0b2b42 28%,#071a2d 68%);color:white;padding:82px 0 88px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(42px,5.2vw,66px);line-height:1.04;letter-spacing:-2.6px;margin:17px 0}.hero h1 span{color:var(--green)}.hero p{max-width:520px;color:#c4d2dc;line-height:1.8;font-size:16px}.ticks{display:flex;gap:20px;flex-wrap:wrap;margin:25px 0;color:#e4edf2;font-size:12px}.ticks span:before{content:"✓";color:var(--green);font-weight:900;margin-right:7px}.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.preview{background:#f7fbfa;border-radius:24px;padding:22px;color:var(--ink);box-shadow:0 28px 80px #0008;transform:rotate(1deg);border:1px solid #ffffff55}.preview-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800}.avatar{background:#dcefe4;border-radius:50%;width:32px;height:32px;display:inline-grid;place-items:center;margin-left:8px}.balance{margin-top:20px;background:linear-gradient(120deg,#0d2942,#126044);border-radius:17px;padding:22px;color:white}.balance small{color:#c8e7d4}.amount{font-size:31px;font-weight:850;margin:8px 0}.balance-foot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#d6e8de}.balance-foot b{background:var(--green);color:#062238;padding:8px 12px;border-radius:9px}.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:14px 0}.action{background:white;border:1px solid var(--line);border-radius:13px;text-align:center;padding:13px 4px;font-size:10px;font-weight:750}.action i{font-style:normal;display:block;font-size:19px;margin-bottom:7px;color:#1caa62}.recent{background:white;border:1px solid var(--line);border-radius:14px;padding:14px}.recent-head{display:flex;justify-content:space-between;font-size:12px;font-weight:800;margin-bottom:8px}.tx{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #eef2f4;font-size:11px}.tx small{display:block;color:var(--muted);margin-top:3px}.positive{color:#169b56;font-weight:800}.negative{font-weight:800}
+.demo-note{background:#fff8e8;color:#76521b;text-align:center;padding:10px 16px;font-size:12px;border-bottom:1px solid #f2dfb8}
+.features{padding:72px 0;background:#fff}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:34px;letter-spacing:-1.2px;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}.feature-icon{width:43px;height:43px;border-radius:13px;background:#e8faef;display:grid;place-items:center;font-size:21px}.feature h3{font-size:16px;margin:17px 0 8px}.feature p{font-size:13px;color:var(--muted);line-height:1.65;margin:0}
+.how{background:var(--paper);padding:68px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:white;border:1px solid var(--line);padding:24px;border-radius:17px}.step b{display:inline-grid;place-items:center;width:30px;height:30px;background:#e6f9ed;color:#139b54;border-radius:10px}.step h3{margin:15px 0 7px}.step p{font-size:13px;line-height:1.6;color:var(--muted)}
+.security{padding:70px 0}.security-box{background:var(--navy);color:white;border-radius:23px;padding:35px;display:flex;justify-content:space-between;gap:30px;align-items:center}.security-box p{color:#c5d3dc;line-height:1.7;max-width:600px}.security-list{display:flex;gap:18px;flex-wrap:wrap;color:#d7e6df;font-size:12px}.security-list span:before{content:"✓ ";color:var(--green);font-weight:900}
+footer{background:#061522;color:#aebdc7;padding:32px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{color:white}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#102b40;color:white;padding:13px 18px;border-radius:12px;box-shadow:0 8px 30px #0003;opacity:0;pointer-events:none;transition:.25s;z-index:30;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.links{display:none}.menu{display:block}.nav-actions .btn-outline{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;gap:35px}.preview{transform:none}.feature-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.security-box{display:block}.security-box .btn{margin-top:12px}}
+@media(max-width:480px){.nav{height:66px}.brand{font-size:19px}.nav-actions .btn{padding:10px 12px}.hero h1{font-size:43px}.feature-grid{grid-template-columns:1fr}.preview{padding:14px}.amount{font-size:26px}.actions{gap:5px}.action{font-size:9px;padding:11px 2px}.hero p{font-size:14px}.security-box{padding:25px}}
+</style></head>
+<body>
+<div class="demo-note">DEMO WEBSITE · Sample balances and transactions only · No real payments or account access</div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">N</span><span>Nova<em>Pay</em><span class="tag">INNOVATION · SECURITY · TRUST</span></span></a>
+<nav class="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#support">Support</a></nav>
+<div class="nav-actions"><button class="btn btn-outline" data-toast="Sign-in is disabled in this demo.">Login</button><button class="btn btn-green" data-toast="Account creation is a demo-only feature.">Get Started →</button><button class="menu" aria-label="Menu" data-toast="Use the page sections below to explore the demo.">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Premium payment experience</div><h1>Smarter Payments.<br><span>A Better Tomorrow.</span></h1>
+<p>Send, receive, pay and grow with NovaPay — a modern payment experience designed around clarity, convenience and trust.</p>
+<div class="ticks"><span>Fast experience</span><span>Security-minded design</span><span>Global-ready concept</span></div>
+<div class="hero-ctas"><button class="btn btn-green" data-toast="Welcome to the NovaPay demo.">Explore Demo →</button><a class="btn btn-outline" href="#how">How it works</a></div>
+</div>
+<div class="preview" aria-label="Illustrative wallet dashboard"><div class="preview-top"><span>NovaPay · Dashboard</span><span>🔔 <span class="avatar">U</span></span></div>
+<div style="font-size:13px;margin-top:20px;font-weight:750">Welcome back, Demo User 👋</div><div style="font-size:10px;color:#718096;margin-top:4px">Your financial overview at a glance.</div>
+<div class="balance"><small>Available balance · Sample</small><div class="amount">₦ 652,600.00</div><div class="balance-foot"><span>Demo wallet</span><b>Fund account +</b></div></div>
+<div class="actions"><div class="action"><i>➤</i>Send</div><div class="action"><i>↓</i>Receive</div><div class="action"><i>ϟ</i>Pay bills</div><div class="action"><i>▦</i>More</div></div>
+<div class="recent"><div class="recent-head"><span>Recent activity</span><span style="color:#169b56">Demo data</span></div>
+<div class="tx"><span>Received · Sample<small>Today · 09:45</small></span><span class="positive">+ ₦1,250.00</span></div>
+<div class="tx"><span>Utility payment · Sample<small>Yesterday · 08:20</small></span><span class="negative">− ₦278.90</span></div>
+<div class="tx"><span>Received · Sample<small>Dec 02 · 17:15</small></span><span class="positive">+ ₦800.00</span></div></div>
+</div></div></section>
+<section class="features" id="features"><div class="wrap"><div class="section-head"><div class="eyebrow">What you can explore</div><h2>One platform. More possibilities.</h2><p>Explore the concept features in this visual demonstration. No banking, payment processing or financial institution connection is active.</p></div>
+<div class="feature-grid">
+<div class="feature"><div class="feature-icon">↗</div><h3>Transfers</h3><p>A clear flow concept for sending and receiving money.</p></div>
+<div class="feature"><div class="feature-icon">♢</div><h3>Security-first design</h3><p>Privacy-conscious screens and clear user guidance.</p></div>
+<div class="feature"><div class="feature-icon">▣</div><h3>Wallet overview</h3><p>A simple place to view illustrative balances and activity.</p></div>
+<div class="feature"><div class="feature-icon">ϟ</div><h3>Bill payments</h3><p>A sample entry point for common bill-payment journeys.</p></div>
+<div class="feature"><div class="feature-icon">◎</div><h3>Global-ready</h3><p>A flexible interface concept for future payment options.</p></div>
+<div class="feature"><div class="feature-icon">☏</div><h3>Help and support</h3><p>Make it easy for visitors to find assistance and information.</p></div>
+</div></div></section>
+<section class="how" id="how"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple by design</div><h2>How the experience works</h2><p>A sample customer journey for the NovaPay website concept.</p></div>
+<div class="steps"><div class="step"><b>1</b><h3>Explore</h3><p>Learn about the platform and the services it is designed to support.</p></div><div class="step"><b>2</b><h3>Review</h3><p>See a clear wallet overview and illustrative transaction activity.</p></div><div class="step"><b>3</b><h3>Get support</h3><p>Find help before using any real financial service.</p></div></div></div></section>
+<section class="security" id="security"><div class="wrap"><div class="security-box"><div><div class="eyebrow">Trust matters</div><h2>Built around transparency.</h2><p>This preview is a front-end demonstration only. It does not connect to a bank, store credentials, verify identity, send OTPs, accept deposits or process payments.</p><div class="security-list"><span>No password collection</span><span>No OTP collection</span><span>No real transactions</span></div></div><a class="btn btn-green" href="#support">Contact / Support →</a></div></div></section>
+<section class="features" id="support"><div class="wrap"><div class="section-head"><div class="eyebrow">We're here to help</div><h2>Support and information</h2><p>For this demo, no live customer support channel is connected. Add verified business contact details before publishing a production service.</p><button class="btn btn-dark" data-toast="No support inbox is connected to this demo yet.">Support information</button></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>NovaPay</strong><br>Innovation · Security · Trust</div><div>© 2026 NovaPay Demo. Illustrative website concept.</div><div><a href="#security">Privacy & safety</a> · <a href="#home">Back to top ↑</a></div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const toast=document.getElementById('toast');let toastTimer;
+document.querySelectorAll('[data-toast]').forEach(el=>el.addEventListener('click',()=>{toast.textContent=el.dataset.toast;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2600)}));
+</script>
+</body></html>

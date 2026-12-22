@@ -1,0 +1,7 @@
+id,created_at,email,first_name,last_name,city,unsubscribed,plan_name,role
+1,1687824000,alfred.adams@example.org,Alfred,Adams,Amsterdam,FALSE,free,marketing
+2,1687737600,bert.blee@example.org,Bert,Blee,New York,FALSE,premium,sales
+3,1687651200,candice.clarin@example.org,Candice,Clarin,Paris,FALSE,free,product
+4,1687651400,david.daniels@example.org,David,Daniels,Buenos Aires,FALSE,premium,marketing
+5,1687823000,elena.ellis@example.org,Elena,Ellis,Tokyo,TRUE,free,engineer
+
